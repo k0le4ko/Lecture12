@@ -1,0 +1,80 @@
+svg {
+  display: block;
+  margin: 2rem auto;
+  max-width: 700px;
+  width: 90%;
+  background: #f7f9fc;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 6px 18px rgba(10, 20, 40, 0.06);
+}
+
+.shape {
+  stroke-width: 5px;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.square {
+  stroke: #1f5fa6;
+  fill: #cfe7ff;
+}
+
+.rect {
+  stroke: #a63d1f;
+  fill: #ffd6c4;
+}
+
+.circle {
+  stroke: #1fa67a;
+  fill: #d6fff1;
+}
+
+.ellipse {
+  stroke: #7b1fa6;
+  fill: #f0d9ff;
+  animation: colorShift 4s linear infinite;
+}
+
+.ellipse:hover {
+  animation-play-state: paused;
+  cursor: pointer;
+}
+
+@keyframes colorShift {
+  0% {
+    stroke: #7b1fa6;
+    fill: #f0d9ff;
+  }
+  25% {
+    stroke: #d47b1f;
+    fill: #fff0d9;
+  }
+  50% {
+    stroke: #1fa6a6;
+    fill: #dff7f7;
+  }
+  75% {
+    stroke: #1f5fa6;
+    fill: #d6e8ff;
+  }
+  100% {
+    stroke: #7b1fa6;
+    fill: #f0d9ff;
+  }
+}
+
+.label {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  font-size: 0.85rem;
+  fill: #1f2a3a;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+.hint {
+      text-anchor:"middle";
+      font-size:"1rem";
+      font-family:"system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial";
+      fill:"#333";
+}
